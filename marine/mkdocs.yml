@@ -1,0 +1,4 @@
+site_name: Marine
+nav:
+  - 首页: index.md
+  - 测试页: test.md
